@@ -1,6 +1,6 @@
 # MySchool Buzzer
 
-Monorepo **Node.js + React** pour la refonte de la plateforme buzzer MySchool.
+Monorepo **Node.js + React** pour la plateforme buzzer MySchool.
 
 ## Structure
 
@@ -67,6 +67,3 @@ cp .env.example .env
 
 Variables : voir `.env.example`.
 
-## Ancien projet
-
-Le code historique reste dans `../MySchool_Online_Buzzer` (Supabase + WebRTC). Ce dépôt est la refonte propre.
