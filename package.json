@@ -1,0 +1,18 @@
+{
+  "name": "myschool-buzzer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Plateforme buzzer MySchool — monorepo Node.js + React",
+  "scripts": {
+    "build": "pnpm -r run build",
+    "test": "pnpm --filter @myschool/shared build && pnpm --filter @myschool/game-engine test",
+    "dev": "pnpm --parallel --filter @myschool/web --filter @myschool/server run dev",
+    "dev:web": "pnpm --filter @myschool/web dev",
+    "dev:server": "pnpm --filter @myschool/server dev"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
